@@ -1,0 +1,8 @@
+.git
+.github
+.env
+app
+node_modules
+public/build
+storage/framework/air*
+storage/logs/*
